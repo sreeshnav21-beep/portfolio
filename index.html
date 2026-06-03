@@ -1,0 +1,332 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahalya | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e1b4b,#312e81);
+color:white;
+overflow-x:hidden;
+}
+
+section{
+padding:80px 10%;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#fff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#f472b6;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+flex-direction:column;
+}
+
+.hero h1{
+font-size:4rem;
+animation:slideUp 1s ease;
+}
+
+.hero span{
+color:#f472b6;
+}
+
+.hero p{
+max-width:700px;
+margin-top:20px;
+font-size:1.1rem;
+opacity:.9;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:12px 30px;
+background:#f472b6;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px #f472b6;
+}
+
+.section-title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+padding:25px;
+border-radius:20px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(244,114,182,.4);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#f472b6;
+}
+
+.timeline{
+max-width:800px;
+margin:auto;
+}
+
+.timeline-item{
+background:rgba(255,255,255,0.08);
+padding:20px;
+margin:20px 0;
+border-left:4px solid #f472b6;
+border-radius:10px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(255,255,255,0.05);
+}
+
+.floating{
+position:absolute;
+width:250px;
+height:250px;
+background:#f472b6;
+filter:blur(120px);
+opacity:.3;
+border-radius:50%;
+top:100px;
+left:-50px;
+animation:float 8s infinite alternate;
+}
+
+@keyframes float{
+from{transform:translateY(0);}
+to{transform:translateY(120px);}
+}
+
+@keyframes slideUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+</style>
+</head>
+<body>
+
+<div class="floating"></div>
+
+<nav>
+<div class="logo">Ahalya</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<h1>Hello, I'm <span>Ahalya</span></h1>
+<p>
+Diploma in Electrical & Electronics Engineering Student,
+passionate dancer, aspiring engineer, and enthusiastic learner
+currently pursuing internship training.
+</p>
+<a href="#about" class="btn">Explore Portfolio</a>
+</section>
+
+<section id="about" class="reveal">
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+<p>
+I am Ahalya, a Diploma student in Electrical and Electronics Engineering.
+I completed my SSLC and Plus Two education and am currently undergoing internship training.
+Beyond academics, I am passionate about dancing, creativity, and continuous learning.
+My goal is to build a successful career in engineering while developing strong professional and technical skills.
+</p>
+</div>
+</section>
+
+<section id="skills" class="reveal">
+<h2 class="section-title">Skills</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Electrical Engineering</h3>
+<p>Basic Circuit Analysis, Wiring, Maintenance</p>
+</div>
+
+<div class="card">
+<h3>Electronics</h3>
+<p>Electronic Components & Fundamentals</p>
+</div>
+
+<div class="card">
+<h3>Computer Skills</h3>
+<p>MS Office, Internet Research, Documentation</p>
+</div>
+
+<div class="card">
+<h3>Soft Skills</h3>
+<p>Communication, Teamwork, Problem Solving</p>
+</div>
+
+<div class="card">
+<h3>Creative Skills</h3>
+<p>Dance, Stage Performance, Confidence Building</p>
+</div>
+</div>
+</section>
+
+<section id="education" class="reveal">
+<h2 class="section-title">Education</h2>
+
+<div class="timeline">
+<div class="timeline-item">
+<h3>Diploma in Electrical & Electronics Engineering</h3>
+<p>Currently Pursuing</p>
+</div>
+
+<div class="timeline-item">
+<h3>Plus Two</h3>
+<p>Completed</p>
+</div>
+
+<div class="timeline-item">
+<h3>SSLC</h3>
+<p>Completed</p>
+</div>
+
+<div class="timeline-item">
+<h3>Internship Training</h3>
+<p>Currently undergoing internship as part of diploma curriculum.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact reveal">
+<h2 class="section-title">Contact</h2>
+
+<div class="card">
+<p><strong>Email:</strong> ahalyaallu2008@gmail.com</p>
+<p><strong>Phone:</strong> 7902326614</p>
+<p><strong>Address:</strong> Punnasseri House, Pallikkal</p>
+<p><strong>Languages:</strong> Malayalam, English, Tamil</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Ahalya Portfolio | Electrical & Electronics Engineering Student</p>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{
+const reveals=document.querySelectorAll('.reveal');
+
+reveals.forEach(item=>{
+const windowHeight=window.innerHeight;
+const revealTop=item.getBoundingClientRect().top;
+const revealPoint=120;
+
+if(revealTop < windowHeight - revealPoint){
+item.classList.add('active');
+}
+});
+});
+</script>
+
+</body>
+</html>
+```
